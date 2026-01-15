@@ -8,7 +8,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
-import com.ojijo.quickpay.navigation.QuickPayNavGraph
+import com.ojijo.quickpay.navigation.AppNavHost
 import com.ojijo.quickpay.ui.theme.QuickpayTheme
 
 class MainActivity : ComponentActivity() {
@@ -17,7 +17,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             QuickpayTheme {
-                QuickPayNavGraph()
+                AppNavHost()
             }
         }
     }

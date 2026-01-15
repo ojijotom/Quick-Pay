@@ -13,16 +13,6 @@ import com.ojijo.quickpay.ui.screens.result.ResultScreen
 import com.ojijo.quickpay.ui.screens.splash.SplashScreen
 import com.ojijo.quickpay.ui.screens.payment.TransactionViewModel
 
-// ------------------- Screens Enum -------------------
-sealed class Screen(val route: String) {
-    object Splash : Screen("splash")
-    object Payment : Screen("payment")
-    object Processing : Screen("processing")
-    object Result : Screen("result/{status}") {
-        fun createRoute(status: String) = "result/$status"
-    }
-}
-
 // ------------------- AppNavHost -------------------
 @Composable
 fun AppNavHost() {
